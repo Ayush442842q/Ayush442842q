@@ -1,0 +1,30 @@
+<svg viewBox="0 0 900 185" width="900" height="185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ayush Singh — systems, open source, ai security, linux tooling">
+  <defs>
+    <linearGradient id="heroGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2328"/>
+      <stop offset="55%" stop-color="#3a2417"/>
+      <stop offset="100%" stop-color="#E85D04"/>
+    </linearGradient>
+    <style>
+      .wave {
+        animation: waveMove 6s ease-in-out infinite;
+      }
+      @keyframes waveMove {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-24px); }
+      }
+    </style>
+  </defs>
+  <path d="M0,0 L900,0 L900,138 C760,178 600,104 450,142 C290,182 140,106 0,146 Z" fill="url(#heroGradLight)"/>
+  <g class="wave" opacity="0.22">
+    <path d="M-30,132 C160,92 310,176 470,136 C630,96 770,174 960,130 L960,190 L-30,190 Z" fill="#ffffff"/>
+  </g>
+  <g opacity="0.16" fill="#ffffff">
+    <circle cx="48" cy="36" r="2"/><circle cx="76" cy="36" r="2"/><circle cx="104" cy="36" r="2"/>
+    <circle cx="48" cy="64" r="2"/><circle cx="76" cy="64" r="2"/><circle cx="104" cy="64" r="2"/>
+    <circle cx="796" cy="36" r="2"/><circle cx="824" cy="36" r="2"/><circle cx="852" cy="36" r="2"/>
+    <circle cx="796" cy="64" r="2"/><circle cx="824" cy="64" r="2"/><circle cx="852" cy="64" r="2"/>
+  </g>
+  <text x="450" y="78" text-anchor="middle" fill="#ffffff" font-size="38" font-weight="800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Ayush Singh</text>
+  <text x="450" y="110" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">systems · open source · ai security · linux tooling</text>
+</svg>

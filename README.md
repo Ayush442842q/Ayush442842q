@@ -1,99 +1,161 @@
-<h1 align="center">Hi, I'm Ayush 👋</h1>
 <p align="center">
-  🎓 Student by day · 🛠️ Open source contributor by night · Love messing with systems
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Ayush Singh — systems · open source · ai security · linux tooling" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
 </p>
+
 <p align="center">
-  <a href="https://x.com/chernobyll11"><img src="https://img.shields.io/badge/X-@chernobyll11-000000?style=flat&logo=x"></a>
-  <a href="https://github.com/Ayush442842q"><img src="https://img.shields.io/badge/GitHub-Ayush442842q-181717?style=flat&logo=github"></a>
+  <a href="https://github.com/Ayush442842q">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=FF6B00&center=true&vCenter=true&width=640&lines=Founder+%40+Telos+Labs+%E2%80%94+building+Poorvabhas+AI;50+merged+PRs+in+pnpm%2Fpnpm+(Rust+%2B+TypeScript);Building+PenguinGit+%26+PenguinGit+Lens+for+Linux;ECE+Student+%40+GLA+University+%C2%B7+India" alt="Typing SVG" />
+  </a>
 </p>
 
----
+<p align="center">
+  <a href="https://poorvabhas-ai.vercel.app/"><img src="https://img.shields.io/badge/Poorvabhas_AI-FF6B00?style=for-the-badge&logo=shield&logoColor=white" alt="Poorvabhas AI" /></a>
+  <a href="https://x.com/chernobyll11"><img src="https://img.shields.io/badge/X-@chernobyll11-161B22?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://linkedin.com/in/chernobyl12"><img src="https://img.shields.io/badge/LinkedIn-chernobyl12-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/labs-ayush"><img src="https://img.shields.io/badge/Org-@labs--ayush-161B22?style=for-the-badge&logo=github&logoColor=white" alt="labs-ayush" /></a>
+  <a href="https://github.com/Ayush442842q"><img src="https://img.shields.io/badge/GitHub-Ayush442842q-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-### About Me
-- 🎓 Currently studying, and building things on the side
-- 🌱 Contributing to open source projects I actually use
-- 🦀 Learning to think in Rust, 🐍 shipping fast in Python, ⚡ scripting the web in TypeScript/JavaScript
-- 🔧 I like tools that get out of your way — CLIs, GUIs for things that shouldn't need a browser, and anything that saves a few keystrokes
+<br />
 
-### 🔭 Currently Building
-**[PenguinGit](https://github.com/Ayush442842q/Penguin-Git)** — a powerful, open-source Git GUI built exclusively for Linux. Visual commit graph, interactive rebasing, visual merge conflict resolution, and repo management, all without leaving the desktop.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch-light.svg" />
+    <img alt="ayush@linux neofetch profile card" src="./assets/neofetch-dark.svg" width="840" />
+  </picture>
+</p>
 
-**[PenguinGit Lens](https://github.com/labs-ayush/PenguinGit-lens)** — a lightweight, open-source VS Code extension and 100% free GitLens alternative. Inline blame, rich commit hover cards, a visual commit graph panel, and file revision history, powered by the local PenguinGit Engine daemon over JSON-RPC/MCP — with deep-link handoff into the PenguinGit desktop app for interactive rebase and 3-way merge conflict resolution.
+<br />
 
-### 🛠️ Projects Built
-**[Claude-app-for-Fedora](https://github.com/Ayush442842q/Claude-app-for-Fedora)** - Repacked the Anthropic's official `.deb` package into `rpm` so fedora and other RPM based flavors.
+### Featured Builds
 
-### 🌱 Open Source Contributions
-
-**Key contributions to [pnpm/pnpm](https://github.com/pnpm/pnpm):**
-
-| PR | What it did |
-|---|---|
-| [#13714](https://github.com/pnpm/pnpm/pull/13714) | Fixed nondeterministic dependency resolution order in pacquet's Rust resolver |
-| [#13604](https://github.com/pnpm/pnpm/pull/13604) | Enforced `dryRun: true` in the resolver for check-only installs, preventing silent `node_modules` mutation |
-| [#13402](https://github.com/pnpm/pnpm/pull/13402) | Fixed `pnpm update --latest` leaving named-registry/JSR dependencies at old versions |
-| [#13124](https://github.com/pnpm/pnpm/pull/13124) | Fixed `peerDependencies` incorrectly overriding real dependency version precedence |
-| [#13541](https://github.com/pnpm/pnpm/pull/13541) | Preserved percent-encoded slashes in registry tarball URLs in lockfiles |
-| [#13719](https://github.com/pnpm/pnpm/pull/13719) | Prevented `blockExoticSubdeps` from incorrectly remapping internal workspace `link:` dependencies |
-| [#13411](https://github.com/pnpm/pnpm/pull/13411) | Fixed POSIX shell shims breaking when invoked via external symlinks |
-| [#14013](https://github.com/pnpm/pnpm/pull/14013) | Prevented frozen installs from rewriting `packageManagerDependencies` in the lockfile |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://poorvabhas-ai.vercel.app/"><strong>🛡️ Poorvabhas AI</strong></a> &nbsp;<code>Active</code><br /><br />
+      Autonomous internal early-warning &amp; behavioral baselining system for insider-risk detection by <strong>Telos Labs</strong>.<br /><br />
+      <sub><code>Rust</code> · <code>Go</code> · <code>Python</code> · <code>Security</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/labs-ayush/Penguin-Git"><strong>🐧 PenguinGit</strong></a> &nbsp;<code>v1.2.0</code><br /><br />
+      Open-source Git GUI for Linux — visual commit graph, interactive rebase, 3-way merge tool, worktrees &amp; MCP/JSON-RPC engine.<br /><br />
+      <sub><code>Rust</code> · <code>Tauri</code> · <code>Git Internals</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/labs-ayush/PenguinGit-lens"><strong>🔍 PenguinGit Lens</strong></a> &nbsp;<code>v0.2.0</code><br /><br />
+      Free, lightweight VS Code alternative to GitLens: inline blame, Git CodeLens, hover cards &amp; commit graph panel.<br /><br />
+      <sub><code>TypeScript</code> · <code>VS Code API</code> · <code>JSON-RPC</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ayush442842q/Claude-app-for-Fedora"><strong>📦 Claude-app-for-Fedora</strong></a> &nbsp;<code>v19.39161.4</code><br /><br />
+      Automated RPM packaging of Anthropic's official Claude Desktop <code>.deb</code> for Fedora and other RPM-based Linux distros.<br /><br />
+      <sub><code>JavaScript</code> · <code>Shell</code> · <code>RPM</code></sub>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>See all merged PRs to pnpm/pnpm (24)</summary>
+  <summary><strong>More Projects</strong></summary>
+  <br />
 
-| PR | What it did |
+| Project | Description |
 |---|---|
-| [#14013](https://github.com/pnpm/pnpm/pull/14013) | Prevented frozen installs from rewriting `packageManagerDependencies` in `pnpm-lock.yaml` |
-| [#13998](https://github.com/pnpm/pnpm/pull/13998) | Fixed Windows code page query in `pacquet` by resolving `chcp.com` explicitly |
-| [#13997](https://github.com/pnpm/pnpm/pull/13997) | Fixed `pnpm init` outputting caret ranges in `devEngines.packageManager.version`, breaking Corepack |
-| [#13993](https://github.com/pnpm/pnpm/pull/13993) | Recognized dotted `--config.<key>=<value>` CLI overrides in pacquet (Rust CLI) |
-| [#13938](https://github.com/pnpm/pnpm/pull/13938) | Cloned package manifests in `createVersionsOverrider` to prevent overrides cache pollution |
-| [#13937](https://github.com/pnpm/pnpm/pull/13937) | Fixed `pnpm self-update` leaving stale `pnpm.ps1` shims on Windows |
-| [#13917](https://github.com/pnpm/pnpm/pull/13917) | Cleaned up invalid/pending `allowBuilds` entries in `pnpm-workspace.yaml` during `pnpm rm` |
-| [#13916](https://github.com/pnpm/pnpm/pull/13916) | Resolved mtime-tick collision in repeat-install fast path forcing full content checks |
-| [#13738](https://github.com/pnpm/pnpm/pull/13738) | Resolved discrepancy between version-policy Evaluator runtime matcher and Normalizer |
-| [#13737](https://github.com/pnpm/pnpm/pull/13737) | Normalized bare string array fields in `trustPolicyExclude`/`minimumReleaseAgeExclude` config |
-| [#13724](https://github.com/pnpm/pnpm/pull/13724) | Prevented `pnpm prune --prod` in workspace root from deleting nested workspace symlinks |
-| [#13719](https://github.com/pnpm/pnpm/pull/13719) | Prevented `blockExoticSubdeps` from remapping internal workspace `link:` dependencies |
-| [#13714](https://github.com/pnpm/pnpm/pull/13714) | Fixed nondeterministic dependency resolution order in pacquet Rust resolver |
-| [#13604](https://github.com/pnpm/pnpm/pull/13604) | Enforced `dryRun: true` in resolver for check-only installs to prevent modifying `node_modules` |
-| [#13541](https://github.com/pnpm/pnpm/pull/13541) | Preserved percent-encoded slashes (`@scope%2fname`) in registry tarball URLs in lockfiles |
-| [#13411](https://github.com/pnpm/pnpm/pull/13411) | Fixed POSIX shell shims (`binstubs`) breaking when invoked via external symlinks |
-| [#13402](https://github.com/pnpm/pnpm/pull/13402) | Fixed `pnpm update --latest` leaving named-registry dependencies at old versions |
-| [#13291](https://github.com/pnpm/pnpm/pull/13291) | Fixed `--dry-run` flag handling in `pnpm version -r`, pinned preview output to release plan |
-| [#13290](https://github.com/pnpm/pnpm/pull/13290) | Prevented recording SSH URLs for Git deps when shorthand specifiers (`github:user/repo`) are used |
-| [#13222](https://github.com/pnpm/pnpm/pull/13222) | Fixed human-readable text printing during `pnpm version -r --json` with no pending changes |
-| [#13124](https://github.com/pnpm/pnpm/pull/13124) | Fixed `peerDependencies` spreading when computing current package specifiers |
-
-*→ [See every PR (open, merged, and closed)](https://github.com/pnpm/pnpm/pulls?q=is%3Apr+author%3AAyush442842q)*
+| [Groq-Based-chatbot](https://github.com/Ayush442842q/Groq-Based-chatbot) | Fast chatbot built on Groq's inference platform |
+| [perplexity-model-council](https://github.com/Ayush442842q/perplexity-model-council) | Experimenting with multi-model "council"-style reasoning |
+| [Python-tools](https://github.com/Ayush442842q/Python-tools) | A self-maintained Python developer toolkit |
 
 </details>
 
-### Other Projects
-| Project | Description |
-|---|---|
-| [Groq-Based-chatbot](https://github.com/Ayush442842q/Groq-Based-chatbot) | A chatbot built on top of Groq's inference speed |
-| [perplexity-model-council](https://github.com/Ayush442842q/perplexity-model-council) | Experimenting with multi-model "council" style reasoning |
-| [Python-tools](https://github.com/Ayush442842q/Python-tools) | A self-maintained Python toolkit |
+<br />
 
-### 🛠️ Tech I Reach For
-<p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
-</p>
+### Open Source Impact
 
-### 📊 GitHub Stats
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <h2><strong>50</strong></h2>
+      <sub>Merged PRs · <a href="https://github.com/pnpm/pnpm/pulls?q=is%3Apr+author%3AAyush442842q">pnpm/pnpm</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <h2><strong>1 + 4</strong></h2>
+      <sub>Merged / Open · <a href="https://github.com/yarnpkg/berry/pulls?q=is%3Apr+author%3AAyush442842q">yarnpkg/berry</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <h2><strong>1</strong></h2>
+      <sub>Merged PR · <a href="https://github.com/scrapy/scrapy/pull/7546">scrapy/scrapy</a></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>Selected merged PRs across pnpm/pnpm, yarnpkg/berry &amp; scrapy/scrapy</strong></summary>
+  <br />
+
+| Repo | PR | What it did |
+|---|---|---|
+| `pnpm/pnpm` | [#14070](https://github.com/pnpm/pnpm/pull/14070) | Enforced CLI options precedence over `pnpmfile` `updateConfig` hooks |
+| `pnpm/pnpm` | [#13720](https://github.com/pnpm/pnpm/pull/13720) | Cleared orphaned nested package directories on interrupted installs |
+| `pnpm/pnpm` | [#14904](https://github.com/pnpm/pnpm/pull/14904) | Inherited workspace root metadata for filtered single-project SBOM output |
+| `pnpm/pnpm` | [#14903](https://github.com/pnpm/pnpm/pull/14903) | Stripped `node_modules` and relative entries from `PATH` in generated shims |
+| `pnpm/pnpm` | [#14855](https://github.com/pnpm/pnpm/pull/14855) | Fixed `pnpm self-update` to update the global binary inside pinned projects |
+| `pnpm/pnpm` | [#14853](https://github.com/pnpm/pnpm/pull/14853) | Expanded braced parameter expressions in `pacquet`'s shell emulator |
+| `pnpm/pnpm` | [#14077](https://github.com/pnpm/pnpm/pull/14077) | Added negation syntax for `allow-build` and pre-emptive build approval |
+| `pnpm/pnpm` | [#13714](https://github.com/pnpm/pnpm/pull/13714) | Fixed nondeterministic dependency resolution order in `pacquet`'s Rust resolver |
+| `pnpm/pnpm` | [#13604](https://github.com/pnpm/pnpm/pull/13604) | Enforced `dryRun: true` in resolver for check-only installs |
+| `pnpm/pnpm` | [#14013](https://github.com/pnpm/pnpm/pull/14013) | Enforced `--frozen-lockfile` for `packageManagerDependencies` |
+| `yarnpkg/berry` | [#7249](https://github.com/yarnpkg/berry/pull/7249) | Patched `got` to prevent crash on settled promise cancelation |
+| `scrapy/scrapy` | [#7546](https://github.com/scrapy/scrapy/pull/7546) | Closed GCS feed temp files after upload |
+
+*→ [See all pnpm/pnpm PRs](https://github.com/pnpm/pnpm/pulls?q=is%3Apr+author%3AAyush442842q)*
+
+</details>
+
+<br />
+
+### Contribution Activity
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayush442842q&show_icons=true&theme=radical&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush442842q&layout=compact&theme=radical&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayush442842q/Ayush442842q/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayush442842q/Ayush442842q/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Ayush442842q/Ayush442842q/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </p>
+
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayush442842q&theme=radical&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayush442842q&show_icons=true&hide_border=true&bg_color=161b22&title_color=FF6B00&icon_color=FF6B00&text_color=e6edf3" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush442842q&layout=compact&hide_border=true&bg_color=161b22&title_color=FF6B00&text_color=e6edf3" alt="Top Languages" />
 </p>
 
----
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayush442842q&hide_border=true&background=161b22&stroke=FF6B00&ring=FF6B00&fire=FF6B00&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=FF6B00&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
+</p>
 
+<br />
 
-<p align="center"><i>Find me tinkering with terminals, Git internals, or whatever breaks next.</i></p>
+### Tech Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,python,ts,js,go,cpp,linux,tauri,nodejs,postgres,git,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,python,ts,js,go,cpp,linux,tauri,nodejs,postgres,git,vscode&theme=light" />
+    <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=rust,python,ts,js,go,cpp,linux,tauri,nodejs,postgres,git,vscode&theme=dark" />
+  </picture>
+</p>
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Find me tinkering with terminals, Git internals, or whatever breaks next." src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+</p>
