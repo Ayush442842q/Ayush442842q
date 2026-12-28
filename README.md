@@ -144,9 +144,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,python,ts,js,go,cpp,linux,tauri,nodejs,postgres,git,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,python,ts,js,go,cpp,linux,tauri,nodejs,postgres,git,vscode&theme=light" />
-    <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=rust,python,ts,js,go,cpp,linux,tauri,nodejs,postgres,git,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cpython%2Cts%2Cjs%2Cgo%2Ccpp%2Clinux%2Ctauri%2Cnodejs%2Cpostgres%2Cgit%2Cvscode&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cpython%2Cts%2Cjs%2Cgo%2Ccpp%2Clinux%2Ctauri%2Cnodejs%2Cpostgres%2Cgit%2Cvscode&amp;theme=light" />
+    <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=rust,python,ts,js,go,cpp,linux,tauri,nodejs,postgres,git,vscode&amp;theme=dark" />
   </picture>
 </p>
 
