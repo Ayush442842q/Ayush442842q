@@ -1,30 +1,81 @@
-<svg viewBox="0 0 900 185" width="900" height="185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ayush Singh — systems, open source, ai security, linux tooling">
+<svg viewBox="0 0 900 200" width="900" height="200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ayush Singh — systems, open source, ai security, linux tooling">
   <defs>
-    <linearGradient id="heroGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#14141f"/>
-      <stop offset="55%" stop-color="#1f1612"/>
-      <stop offset="100%" stop-color="#FF6B00"/>
+    <linearGradient id="bgGradD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#17121b"/>
+      <stop offset="100%" stop-color="#2b1407"/>
     </linearGradient>
+    <radialGradient id="orbOrangeD" cx="82%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#FF6B00" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbIndigoD" cx="16%" cy="30%" r="42%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGradD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffb078"/>
+    </linearGradient>
+    <linearGradient id="accentLineD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF6B00" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="waveClipD">
+      <path d="M0,0 L900,0 L900,152 C750,192 595,112 450,154 C295,196 140,118 0,158 Z"/>
+    </clipPath>
     <style>
-      .wave {
-        animation: waveMove 6s ease-in-out infinite;
-      }
-      @keyframes waveMove {
-        0%, 100% { transform: translateX(0px); }
-        50% { transform: translateX(-24px); }
+      .wave1 { animation: w1 7s ease-in-out infinite; }
+      .wave2 { animation: w2 9s ease-in-out infinite; }
+      .pulse { animation: pl 2.6s ease-in-out infinite; }
+      .ring { transform-origin: 450px 84px; animation: rg 4.8s ease-out infinite; }
+      .ring2 { transform-origin: 450px 84px; animation: rg 4.8s ease-out 2.4s infinite; }
+      @keyframes w1 { 0%,100% { transform: translateX(0); } 50% { transform: translateX(-26px); } }
+      @keyframes w2 { 0%,100% { transform: translateX(-18px); } 50% { transform: translateX(18px); } }
+      @keyframes pl { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes rg {
+        0% { transform: scale(0.45); opacity: 0.32; }
+        100% { transform: scale(1.9); opacity: 0; }
       }
     </style>
   </defs>
-  <path d="M0,0 L900,0 L900,138 C760,178 600,104 450,142 C290,182 140,106 0,146 Z" fill="url(#heroGradDark)"/>
-  <g class="wave" opacity="0.22">
-    <path d="M-30,132 C160,92 310,176 470,136 C630,96 770,174 960,130 L960,190 L-30,190 Z" fill="#ffffff"/>
+
+  <g clip-path="url(#waveClipD)">
+    <rect width="900" height="200" fill="url(#bgGradD)"/>
+    <rect width="900" height="200" fill="url(#orbOrangeD)"/>
+    <rect width="900" height="200" fill="url(#orbIndigoD)"/>
+
+    <!-- Subtle radar rings -->
+    <circle class="ring" cx="450" cy="84" r="95" fill="none" stroke="#FF6B00" stroke-width="1"/>
+    <circle class="ring2" cx="450" cy="84" r="95" fill="none" stroke="#FF6B00" stroke-width="1"/>
+
+    <!-- Minimal dot matrix corners -->
+    <g opacity="0.16" fill="#ffffff">
+      <circle cx="44" cy="34" r="1.8"/><circle cx="68" cy="34" r="1.8"/><circle cx="92" cy="34" r="1.8"/><circle cx="116" cy="34" r="1.8"/>
+      <circle cx="44" cy="58" r="1.8"/><circle cx="68" cy="58" r="1.8"/><circle cx="92" cy="58" r="1.8"/>
+      <circle cx="784" cy="34" r="1.8"/><circle cx="808" cy="34" r="1.8"/><circle cx="832" cy="34" r="1.8"/><circle cx="856" cy="34" r="1.8"/>
+      <circle cx="808" cy="58" r="1.8"/><circle cx="832" cy="58" r="1.8"/><circle cx="856" cy="58" r="1.8"/>
+    </g>
+
+    <!-- Status pill -->
+    <rect x="361" y="22" width="178" height="23" rx="11.5" fill="rgba(255,107,0,0.14)" stroke="rgba(255,107,0,0.48)" stroke-width="1"/>
+    <circle class="pulse" cx="378" cy="33.5" r="3.2" fill="#FF6B00"/>
+    <text x="456" y="37.5" text-anchor="middle" fill="#ffb078" font-size="10.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">SHIPPING · OPEN TO OSS</text>
+
+    <!-- Name & Tagline -->
+    <text x="450" y="96" text-anchor="middle" fill="url(#titleGradD)" font-size="44" font-weight="800" letter-spacing="-0.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Ayush Singh</text>
+    <rect x="275" y="109" width="350" height="1.5" fill="url(#accentLineD)"/>
+    <text x="450" y="131" text-anchor="middle" fill="rgba(230,237,243,0.86)" font-size="14" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">systems · open source · ai security · linux tooling</text>
+
+    <!-- Layered animated waves -->
+    <g class="wave2" opacity="0.16">
+      <path d="M-40,144 C150,104 300,186 460,148 C620,108 770,184 960,142 L960,210 L-40,210 Z" fill="#FF6B00"/>
+    </g>
+    <g class="wave1" opacity="0.20">
+      <path d="M-40,152 C170,118 320,192 480,150 C640,112 790,188 960,148 L960,210 L-40,210 Z" fill="#ffffff"/>
+    </g>
   </g>
-  <g opacity="0.16" fill="#ffffff">
-    <circle cx="48" cy="36" r="2"/><circle cx="76" cy="36" r="2"/><circle cx="104" cy="36" r="2"/>
-    <circle cx="48" cy="64" r="2"/><circle cx="76" cy="64" r="2"/><circle cx="104" cy="64" r="2"/>
-    <circle cx="796" cy="36" r="2"/><circle cx="824" cy="36" r="2"/><circle cx="852" cy="36" r="2"/>
-    <circle cx="796" cy="64" r="2"/><circle cx="824" cy="64" r="2"/><circle cx="852" cy="64" r="2"/>
-  </g>
-  <text x="450" y="78" text-anchor="middle" fill="#ffffff" font-size="38" font-weight="800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Ayush Singh</text>
-  <text x="450" y="110" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">systems · open source · ai security · linux tooling</text>
 </svg>

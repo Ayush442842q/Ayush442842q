@@ -30,7 +30,7 @@
   </picture>
 </p>
 
-<br />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### Featured Builds
 
@@ -73,26 +73,17 @@
 
 </details>
 
-<br />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### Open Source Impact
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="33%">
-      <h2><strong>50</strong></h2>
-      <sub>Merged PRs · <a href="https://github.com/pnpm/pnpm/pulls?q=is%3Apr+author%3AAyush442842q">pnpm/pnpm</a></sub>
-    </td>
-    <td align="center" width="33%">
-      <h2><strong>1 + 4</strong></h2>
-      <sub>Merged / Open · <a href="https://github.com/yarnpkg/berry/pulls?q=is%3Apr+author%3AAyush442842q">yarnpkg/berry</a></sub>
-    </td>
-    <td align="center" width="33%">
-      <h2><strong>1</strong></h2>
-      <sub>Merged PR · <a href="https://github.com/scrapy/scrapy/pull/7546">scrapy/scrapy</a></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-impact-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/oss-impact-light.svg" />
+    <img alt="Open Source Impact: 50 merged PRs in pnpm/pnpm, 1 merged and 4 open in yarnpkg/berry, 1 merged in scrapy/scrapy" src="./assets/oss-impact-dark.svg" width="840" />
+  </picture>
+</p>
 
 <details>
   <summary><strong>Selected merged PRs across pnpm/pnpm, yarnpkg/berry &amp; scrapy/scrapy</strong></summary>
@@ -117,9 +108,9 @@
 
 </details>
 
-<br />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-### Contribution Activity
+### Contribution Activity &amp; Stats
 
 <p align="center">
   <picture>
@@ -130,15 +121,22 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayush442842q&show_icons=true&hide_border=true&bg_color=161b22&title_color=FF6B00&icon_color=FF6B00&text_color=e6edf3" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush442842q&layout=compact&hide_border=true&bg_color=161b22&title_color=FF6B00&text_color=e6edf3" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dashboard-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-dashboard-light.svg" />
+    <img alt="GitHub Activity & Most Used Languages Dashboard" src="./assets/stats-dashboard-dark.svg" width="840" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayush442842q&hide_border=true&background=161b22&stroke=FF6B00&ring=FF6B00&fire=FF6B00&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=FF6B00&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Ayush442842q&amp;hide_border=true&amp;background=161b22&amp;stroke=FF6B00&amp;ring=FF6B00&amp;fire=FF6B00&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;currStreakLabel=FF6B00&amp;sideLabels=8b949e&amp;dates=8b949e&amp;border_radius=14" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Ayush442842q&amp;hide_border=true&amp;background=f6f8fa&amp;stroke=E85D04&amp;ring=E85D04&amp;fire=E85D04&amp;currStreakNum=1f2328&amp;sideNums=1f2328&amp;currStreakLabel=E85D04&amp;sideLabels=656d76&amp;dates=656d76&amp;border_radius=14" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayush442842q&amp;hide_border=true&amp;background=161b22&amp;stroke=FF6B00&amp;ring=FF6B00&amp;fire=FF6B00&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;currStreakLabel=FF6B00&amp;sideLabels=8b949e&amp;dates=8b949e&amp;border_radius=14" alt="GitHub Streak" />
+  </picture>
 </p>
 
-<br />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### Tech Stack
 
