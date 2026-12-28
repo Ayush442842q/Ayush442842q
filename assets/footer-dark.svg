@@ -1,0 +1,10 @@
+<svg viewBox="0 0 900 58" width="900" height="58" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Find me tinkering with terminals, Git internals, or whatever breaks next.">
+  <defs>
+    <linearGradient id="footGradDark" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#14141f"/>
+      <stop offset="100%" stop-color="#FF6B00"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,26 C180,58 340,0 520,30 C680,56 780,14 900,28 L900,58 L0,58 Z" fill="url(#footGradDark)"/>
+  <text x="450" y="45" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Find me tinkering with terminals, Git internals, or whatever breaks next.</text>
+</svg>
