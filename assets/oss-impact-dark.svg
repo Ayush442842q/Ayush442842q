@@ -1,0 +1,54 @@
+<svg viewBox="0 0 840 138" width="840" height="138" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open Source Impact: 50 merged PRs in pnpm/pnpm, 1 merged and 4 open PRs in yarnpkg/berry, 1 merged PR in scrapy/scrapy">
+  <defs>
+    <linearGradient id="cardBgD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b212a"/>
+      <stop offset="100%" stop-color="#12161d"/>
+    </linearGradient>
+    <radialGradient id="topGlowD" cx="50%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topBarD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#FF6B00" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0.1"/>
+    </linearGradient>
+    <style>
+      .dot { animation: dp 2.4s ease-in-out infinite; }
+      @keyframes dp { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <!-- Card 1: pnpm/pnpm -->
+  <g transform="translate(0, 6)">
+    <rect width="268" height="124" rx="14" fill="url(#cardBgD)" stroke="#30363d" stroke-width="1.2"/>
+    <rect width="268" height="72" rx="14" fill="url(#topGlowD)"/>
+    <rect x="28" y="0.5" width="212" height="2.2" rx="1.1" fill="url(#topBarD)"/>
+    <circle class="dot" cx="134" cy="23" r="3" fill="#FF6B00"/>
+    <text x="134" y="70" text-anchor="middle" fill="#FF6B00" font-size="44" font-weight="800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">50</text>
+    <text x="134" y="93" text-anchor="middle" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Merged PRs</text>
+    <text x="134" y="111" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">pnpm/pnpm · Rust + TS</text>
+  </g>
+
+  <!-- Card 2: yarnpkg/berry -->
+  <g transform="translate(286, 6)">
+    <rect width="268" height="124" rx="14" fill="url(#cardBgD)" stroke="#30363d" stroke-width="1.2"/>
+    <rect width="268" height="72" rx="14" fill="url(#topGlowD)"/>
+    <rect x="28" y="0.5" width="212" height="2.2" rx="1.1" fill="url(#topBarD)"/>
+    <circle class="dot" cx="134" cy="23" r="3" fill="#3fb950"/>
+    <text x="134" y="70" text-anchor="middle" fill="#ffffff" font-size="40" font-weight="800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">1 <tspan fill="#FF6B00" font-size="30">+</tspan> <tspan fill="#8b949e" font-size="34">4</tspan></text>
+    <text x="134" y="93" text-anchor="middle" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Merged / Open PRs</text>
+    <text x="134" y="111" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">yarnpkg/berry · TypeScript</text>
+  </g>
+
+  <!-- Card 3: scrapy/scrapy -->
+  <g transform="translate(572, 6)">
+    <rect width="268" height="124" rx="14" fill="url(#cardBgD)" stroke="#30363d" stroke-width="1.2"/>
+    <rect width="268" height="72" rx="14" fill="url(#topGlowD)"/>
+    <rect x="28" y="0.5" width="212" height="2.2" rx="1.1" fill="url(#topBarD)"/>
+    <circle class="dot" cx="134" cy="23" r="3" fill="#FF6B00"/>
+    <text x="134" y="70" text-anchor="middle" fill="#FF6B00" font-size="44" font-weight="800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">1</text>
+    <text x="134" y="93" text-anchor="middle" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Merged PR</text>
+    <text x="134" y="111" text-anchor="middle" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">scrapy/scrapy · Python</text>
+  </g>
+</svg>

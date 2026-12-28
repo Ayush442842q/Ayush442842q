@@ -1,0 +1,145 @@
+<svg viewBox="0 0 840 248" width="840" height="248" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Stats Dashboard: 1,621 contributions, 785 commits, 158 merged PRs, 222 issues, 49 code reviews, and language breakdown">
+  <defs>
+    <linearGradient id="panelBgD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b212a"/>
+      <stop offset="100%" stop-color="#11151c"/>
+    </linearGradient>
+    <radialGradient id="cornerGlowD" cx="100%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGradD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb078"/>
+      <stop offset="100%" stop-color="#FF6B00"/>
+    </linearGradient>
+    <clipPath id="segClipD">
+      <rect x="28" y="64" width="356" height="11" rx="5.5"/>
+    </clipPath>
+    <style>
+      .bar-anim { transform-origin: left center; }
+    </style>
+  </defs>
+
+  <!-- LEFT PANEL: GitHub Activity -->
+  <g transform="translate(0, 4)">
+    <rect width="412" height="240" rx="16" fill="url(#panelBgD)" stroke="#30363d" stroke-width="1.2"/>
+    <rect width="412" height="160" rx="16" fill="url(#cornerGlowD)"/>
+
+    <text x="28" y="34" fill="#FF6B00" font-size="13.5" font-weight="700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">GitHub Activity</text>
+    <text x="384" y="34" text-anchor="end" fill="#8b949e" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2026</text>
+
+    <!-- Stat Rows -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">
+      <!-- Row 1 -->
+      <circle cx="36" cy="70" r="4" fill="#FF6B00"/>
+      <text x="50" y="74.5" fill="#c9d1d9">Commits</text>
+      <text x="218" y="74.5" text-anchor="end" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">785</text>
+
+      <!-- Row 2 -->
+      <circle cx="36" cy="102" r="4" fill="#3fb950"/>
+      <text x="50" y="106.5" fill="#c9d1d9">Merged PRs</text>
+      <text x="218" y="106.5" text-anchor="end" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">158</text>
+
+      <!-- Row 3 -->
+      <circle cx="36" cy="134" r="4" fill="#a371f7"/>
+      <text x="50" y="138.5" fill="#c9d1d9">Issues Opened</text>
+      <text x="218" y="138.5" text-anchor="end" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">222</text>
+
+      <!-- Row 4 -->
+      <circle cx="36" cy="166" r="4" fill="#58a6ff"/>
+      <text x="50" y="170.5" fill="#c9d1d9">PR Reviews</text>
+      <text x="218" y="170.5" text-anchor="end" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">49</text>
+    </g>
+
+    <!-- Glowing Circular Contribution Gauge -->
+    <g transform="translate(316, 118)">
+      <circle cx="0" cy="0" r="54" fill="none" stroke="#252c36" stroke-width="9"/>
+      <circle cx="0" cy="0" r="54" fill="none" stroke="url(#ringGradD)" stroke-width="9" stroke-linecap="round"
+              stroke-dasharray="339.3" stroke-dashoffset="339.3" transform="rotate(-90)">
+        <animate attributeName="stroke-dashoffset" from="339.3" to="68" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+      </circle>
+      <text x="0" y="3" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">1,621</text>
+      <text x="0" y="21" text-anchor="middle" fill="#8b949e" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">CONTRIBS</text>
+    </g>
+
+    <!-- Footer meta strip -->
+    <line x1="28" y1="196" x2="384" y2="196" stroke="#252c36" stroke-width="1"/>
+    <text x="28" y="218" fill="#8b949e" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">21 followers · 11 public repos · @labs-ayush</text>
+  </g>
+
+  <!-- RIGHT PANEL: Language Breakdown -->
+  <g transform="translate(428, 4)">
+    <rect width="412" height="240" rx="16" fill="url(#panelBgD)" stroke="#30363d" stroke-width="1.2"/>
+    <rect width="412" height="160" rx="16" fill="url(#cornerGlowD)"/>
+
+    <text x="28" y="34" fill="#FF6B00" font-size="13.5" font-weight="700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">Most Used Languages</text>
+    <text x="384" y="34" text-anchor="end" fill="#8b949e" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">own + org repos</text>
+
+    <!-- Stacked Segmented Bar (Total 356px) -->
+    <g clip-path="url(#segClipD)">
+      <rect x="28" y="64" width="186" height="11" fill="#3572A5"/>
+      <rect x="214" y="64" width="90" height="11" fill="#f1e05a"/>
+      <rect x="304" y="64" width="63" height="11" fill="#e34c26"/>
+      <rect x="367" y="64" width="11" height="11" fill="#dea584"/>
+      <rect x="378" y="64" width="3" height="11" fill="#3178c6"/>
+      <rect x="381" y="64" width="3" height="11" fill="#89e051"/>
+    </g>
+
+    <!-- Language Grid (2 cols x 3 rows) with sleek bars -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+      <!-- Python -->
+      <circle cx="34" cy="108" r="4.5" fill="#3572A5"/>
+      <text x="46" y="112" fill="#e6edf3" font-weight="600">Python</text>
+      <text x="192" y="112" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">52.3%</text>
+      <rect x="28" y="120" width="164" height="5" rx="2.5" fill="#252c36"/>
+      <rect x="28" y="120" width="0" height="5" rx="2.5" fill="#3572A5">
+        <animate attributeName="width" from="0" to="142" dur="0.9s" fill="freeze"/>
+      </rect>
+
+      <!-- JavaScript -->
+      <circle cx="222" cy="108" r="4.5" fill="#f1e05a"/>
+      <text x="234" y="112" fill="#e6edf3" font-weight="600">JavaScript</text>
+      <text x="384" y="112" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">25.3%</text>
+      <rect x="216" y="120" width="168" height="5" rx="2.5" fill="#252c36"/>
+      <rect x="216" y="120" width="0" height="5" rx="2.5" fill="#f1e05a">
+        <animate attributeName="width" from="0" to="92" dur="0.9s" fill="freeze"/>
+      </rect>
+
+      <!-- HTML -->
+      <circle cx="34" cy="150" r="4.5" fill="#e34c26"/>
+      <text x="46" y="154" fill="#e6edf3" font-weight="600">HTML</text>
+      <text x="192" y="154" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">17.8%</text>
+      <rect x="28" y="162" width="164" height="5" rx="2.5" fill="#252c36"/>
+      <rect x="28" y="162" width="0" height="5" rx="2.5" fill="#e34c26">
+        <animate attributeName="width" from="0" to="70" dur="0.9s" fill="freeze"/>
+      </rect>
+
+      <!-- Rust -->
+      <circle cx="222" cy="150" r="4.5" fill="#dea584"/>
+      <text x="234" y="154" fill="#e6edf3" font-weight="600">Rust</text>
+      <text x="384" y="154" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">3.2%</text>
+      <rect x="216" y="162" width="168" height="5" rx="2.5" fill="#252c36"/>
+      <rect x="216" y="162" width="0" height="5" rx="2.5" fill="#dea584">
+        <animate attributeName="width" from="0" to="34" dur="0.9s" fill="freeze"/>
+      </rect>
+
+      <!-- TypeScript -->
+      <circle cx="34" cy="192" r="4.5" fill="#3178c6"/>
+      <text x="46" y="196" fill="#e6edf3" font-weight="600">TypeScript</text>
+      <text x="192" y="196" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">0.8%</text>
+      <rect x="28" y="204" width="164" height="5" rx="2.5" fill="#252c36"/>
+      <rect x="28" y="204" width="0" height="5" rx="2.5" fill="#3178c6">
+        <animate attributeName="width" from="0" to="20" dur="0.9s" fill="freeze"/>
+      </rect>
+
+      <!-- Shell -->
+      <circle cx="222" cy="192" r="4.5" fill="#89e051"/>
+      <text x="234" y="196" fill="#e6edf3" font-weight="600">Shell</text>
+      <text x="384" y="196" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">0.6%</text>
+      <rect x="216" y="204" width="168" height="5" rx="2.5" fill="#252c36"/>
+      <rect x="216" y="204" width="0" height="5" rx="2.5" fill="#89e051">
+        <animate attributeName="width" from="0" to="16" dur="0.9s" fill="freeze"/>
+      </rect>
+    </g>
+  </g>
+</svg>
