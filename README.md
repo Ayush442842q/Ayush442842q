@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Ayush442842q">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=FF6B00&center=true&vCenter=true&width=640&lines=Founder+%40+Telos+Labs+%E2%80%94+building+Poorvabhas+AI;50+merged+PRs+in+pnpm%2Fpnpm+(Rust+%2B+TypeScript);Building+PenguinGit+%26+PenguinGit+Lens+for+Linux;ECE+Student+%40+GLA+University+%C2%B7+India" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1100&color=FF6B00&center=true&vCenter=true&width=640&lines=Founder+%40+Telos+Labs+%E2%80%94+building+Poorvabhas+AI;50+merged+PRs+in+pnpm%2Fpnpm+(Rust+%2B+TypeScript);Building+PenguinGit+%26+PenguinGit+Lens+for+Linux;Open+Source+Contributor+%C2%B7+India" alt="Typing SVG" />
   </a>
 </p>
 
